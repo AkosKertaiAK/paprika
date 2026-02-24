@@ -1,0 +1,45 @@
+body {
+    background-color: #FFEFD5;
+}
+
+img {
+    border: 1pt solid;
+}
+
+table {
+    width: 300pt;
+    border: 1pt solid;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+td {
+    border: 1px solid black;
+    padding: 5px;
+}
+
+.jobb {
+    text-align: center;
+    width: 120px;
+}
+
+
+.zold {
+    text-align: center;
+    background-color: lightgreen;
+}
+
+.sarga {
+    text-align: center;
+    background-color: yellow;
+}
+
+.piros {
+    text-align: center;
+    background-color: red;
+}
+
+.lila {
+    text-align: center;
+    background-color: plum;
+}
